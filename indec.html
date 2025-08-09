@@ -1,0 +1,152 @@
+
+<!doctype html>
+<html lang="ar">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Amr Tools – ضاغط الصور أونلاين</title>
+  <style>
+    :root{
+      --accent:#6c63ff;
+      --bg:#f5f6fb;
+    }
+    body{
+      font-family:system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial;
+      direction:rtl;
+      background:var(--bg);
+      color:#121212;
+      margin:0;
+      padding:0;
+      display:flex;
+      flex-direction:column;
+      min-height:100vh;
+    }
+    header{
+      background:var(--accent);
+      color:#fff;
+      padding:10px 20px;
+      display:flex;
+      align-items:center;
+      gap:10px;
+    }
+    header img{
+      width:32px;
+      height:32px;
+    }
+    header h1{
+      margin:0;
+      font-size:18px;
+    }
+    .app{
+      flex:1;
+      width:100%;
+      max-width:920px;
+      background:#fff;
+      border-radius:12px;
+      box-shadow:0 10px 30px rgba(20,20,60,0.06);
+      padding:22px;
+      margin:20px auto;
+    }
+    h2{margin:0 0 10px;font-size:20px}
+    p{margin:6px 0 16px;color:#555}
+    .drop{
+      border:2px dashed #e6e9ef;
+      border-radius:10px;
+      padding:20px;
+      text-align:center;
+      cursor:pointer;
+      background:#fcfdff;
+    }
+    .controls{
+      display:flex;
+      gap:12px;
+      margin-top:14px;
+      flex-wrap:wrap
+    }
+    .controls label{display:flex;flex-direction:column;font-size:13px}
+    input[type=range]{width:220px}
+    .list{margin-top:16px;display:grid;gap:10px}
+    .item{
+      display:flex;gap:10px;align-items:center;
+      padding:8px 10px;
+      border-radius:8px;
+      background:#fbfbff;
+      border:1px solid #f0f2f8
+    }
+    .thumb{width:64px;height:48px;object-fit:cover;border-radius:6px;border:1px solid #eaeef7}
+    .meta{flex:1;min-width:0}
+    .meta b{display:block}
+    .actions{display:flex;gap:8px}
+    button{
+      background:var(--accent);
+      color:#fff;
+      border:0;
+      padding:8px 12px;
+      border-radius:8px;
+      cursor:pointer
+    }
+    button.ghost{
+      background:#fff;
+      border:1px solid #ddd;
+      color:#333
+    }
+    small{color:#888}
+    footer{
+      background:#222;
+      color:#ccc;
+      text-align:center;
+      padding:10px;
+      font-size:13px
+    }
+    @media (max-width:600px){
+      .controls{flex-direction:column}
+      input[type=range]{width:100%}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="https://cdn-icons-png.flaticon.com/512/1828/1828884.png" alt="logo">
+    <h1>Amr Tools</h1>
+  </header>
+
+  <div class="app">
+    <h2>ضاغط الصور أونلاين – Amr Tools</h2>
+    <p>اسحب الصور هنا أو اضغط لاختيارها. تحكم في الجودة والحجم لتقليل المساحة مع الحفاظ على الجودة.</p>
+
+    <div id="drop" class="drop">
+      <div id="dropText">اسحب الصور هنا أو اضغط للاختيار</div>
+      <input id="fileInput" type="file" accept="image/*" multiple style="display:none" />
+    </div>
+
+    <div class="controls">
+      <label>جودة (Quality) <small id="qval">0.8</small>
+        <input id="quality" type="range" min="0.1" max="1" step="0.05" value="0.8" />
+      </label>
+
+      <label>عرض أقصى (px) <small id="wval">1920</small>
+        <input id="maxWidth" type="range" min="200" max="3840" step="10" value="1920" />
+      </label>
+
+      <label style="align-self:end">
+        <button id="processBtn">ضغط الصور</button>
+      </label>
+
+      <label style="align-self:end">
+        <button id="downloadZip" class="ghost">تحميل الكل zip</button>
+      </label>
+    </div>
+
+    <div id="list" class="list"></div>
+  </div>
+
+  <footer>
+    © 2025 Amr Tools – جميع الحقوق محفوظة
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js"></script>
+  <script>
+  // الكود الجافاسكربت نفس النسخة السابقة (انسخ نفس الكود من الإصدار اللي اشتغل معاك)
+  </script>
+</body>
+</html>
